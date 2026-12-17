@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{% assign projects = site.projects | sort: "order" %}
+<section class="hero">
+  <p class="hello">Hi, I'm</p>
+  <h1>{{ site.author.name }}</h1>
+  <p class="tagline">{{ site.tagline }}</p>
+  <p class="about">
+    Write two or three sentences about yourself here: what you study or work on,
+    what you are interested in, and what visitors will find on this page.
+  </p>
+  <p class="contact">
+    {% if site.author.location != "" %}<span>📍 {{ site.author.location }}</span>{% endif %}
+    {% if site.author.email != "" %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+    {% if site.author.github != "" %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+    {% if site.author.linkedin != "" %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>{% endif %}
+    {% if site.author.cv != "" %}<a href="{{ site.author.cv | relative_url }}">CV (PDF)</a>{% endif %}
+  </p>
+</section>
+
+<nav class="toc" aria-label="Project sections">
+  <a href="#featured">Featured</a>
+  {% for s in site.data.sections %}{% assign n = projects | where: "category", s.id | where_exp: "p", "p.featured != true" %}{% if n.size > 0 %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endif %}{% endfor %}
+</nav>
+
+<section id="projects">
+  {% assign featured = projects | where: "featured", true %}
+  {% if featured.size > 0 %}
+  <header class="section-head" id="featured">
+    <h2>Featured</h2>
+    <p>The projects I am proudest of.</p>
+  </header>
+  <div class="grid grid-featured">
+    {% for p in featured %}{% include project-card.html p=p %}{% endfor %}
+  </div>
+  {% endif %}
+
+  {% for s in site.data.sections %}
+  {% assign group = projects | where: "category", s.id | where_exp: "p", "p.featured != true" %}
+  {% if group.size > 0 %}
+  <header class="section-head" id="{{ s.id }}">
+    <h2>{{ s.title }}</h2>
+    <p>{{ s.blurb }}</p>
+  </header>
+  <div class="grid">
+    {% for p in group %}{% include project-card.html p=p %}{% endfor %}
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>

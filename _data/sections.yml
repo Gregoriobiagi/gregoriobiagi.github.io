@@ -1,0 +1,11 @@
+# The groups your projects are sorted into, in the order they appear.
+# Each project file says which group it belongs to with "category: <id>".
+- id: engineering
+  title: Engineering
+  blurb: "Design, analysis and simulation projects."
+- id: software
+  title: Software
+  blurb: "Code, tools and data projects."
+- id: other
+  title: Other
+  blurb: "Everything else I have built or studied."

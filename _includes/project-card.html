@@ -1,0 +1,10 @@
+{% assign p = include.p %}
+<a class="card" href="{{ p.url | relative_url }}">
+  <div class="card-img"><img src="{{ p.image | default: '/assets/img/placeholder.svg' | relative_url }}" alt="" loading="lazy"></div>
+  <div class="card-body">
+    {% if p.date_label %}<p class="card-meta">{{ p.date_label }}{% if p.context %} · {{ p.context }}{% endif %}</p>{% endif %}
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.summary }}</p>
+    {% if p.tools %}<ul class="tags">{% for t in p.tools %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+</a>

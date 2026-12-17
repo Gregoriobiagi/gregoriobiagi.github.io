@@ -1,0 +1,29 @@
+# ------------------------------------------------------------------
+# Site settings. Edit the values on the right of each colon.
+# After editing this file, GitHub rebuilds the site in about a minute.
+# ------------------------------------------------------------------
+title: Gregorio            # shown in the browser tab
+tagline: "Student · write one line about what you do"
+description: "Portfolio of my projects."
+lang: en
+
+author:
+  name: Gregorio YOUR-SURNAME
+  location: "City, Country"
+  email: you@example.com
+  github: Gregoriobiagi
+  linkedin: ""             # the part after linkedin.com/in/ ; leave "" to hide
+  cv: ""                   # e.g. assets/cv/CV.pdf ; leave "" to hide
+
+# Each project is one file in the _projects folder.
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
