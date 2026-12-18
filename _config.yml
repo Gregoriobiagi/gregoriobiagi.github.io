@@ -13,7 +13,7 @@ author:
   email: gregorio2001biagi@gmail.com
   github: Gregoriobiagi
   linkedin: "gregorio-biagi-664678310"             # the part after linkedin.com/in/ ; leave "" to hide
-  cv: "assets\cv\Gregorio_Maria_Biagi_CV_with_exams.pdf"                   # e.g. assets/cv/CV.pdf ; leave "" to hide
+  cv: "assets/cv/Gregorio_Maria_Biagi_CV_with_exams.pdf"                   # e.g. assets/cv/CV.pdf ; leave "" to hide
 
 # Each project is one file in the _projects folder.
 collections:
