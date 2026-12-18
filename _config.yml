@@ -2,18 +2,18 @@
 # Site settings. Edit the values on the right of each colon.
 # After editing this file, GitHub rebuilds the site in about a minute.
 # ------------------------------------------------------------------
-title: Gregorio            # shown in the browser tab
-tagline: "Student · write one line about what you do"
+title: Gregorio Biagi           # shown in the browser tab
+tagline: "Mechanical Engineer | CAD | FEM | CFD"
 description: "Portfolio of my projects."
 lang: en
 
 author:
-  name: Gregorio YOUR-SURNAME
-  location: "City, Country"
-  email: you@example.com
+  name: Gregorio Biagi
+  location: "Turin, Italy"
+  email: gregorio2001biagi@gmail.com
   github: Gregoriobiagi
-  linkedin: ""             # the part after linkedin.com/in/ ; leave "" to hide
-  cv: ""                   # e.g. assets/cv/CV.pdf ; leave "" to hide
+  linkedin: "gregorio-biagi-664678310"             # the part after linkedin.com/in/ ; leave "" to hide
+  cv: "assets\cv\Gregorio_Maria_Biagi_CV_with_exams.pdf"                   # e.g. assets/cv/CV.pdf ; leave "" to hide
 
 # Each project is one file in the _projects folder.
 collections:
